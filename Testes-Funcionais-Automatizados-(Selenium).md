@@ -1,5 +1,5 @@
 ## Descrição
-Os Testes Funcionais Automatizados foram realizados utilizando o Selenium IDE.
+Os Testes Funcionais Automatizados foram realizados utilizando o Selenium IDE, mais especificamente pela extensão criada para o Google Chrome.
 
 Estes testes automatizados estão localizados na pasta "Selenium Scripts", link a seguir:
 //https://github.com/Restaurante-Escola/restaurante-escola-front/tree/main/Selenium_Scripts
